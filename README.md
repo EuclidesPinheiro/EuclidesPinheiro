@@ -30,7 +30,7 @@ engineering discipline:
 **Slide as One** is my first game: a sliding puzzle for Android where pieces that touch stick
 together and must leave the board as one.
 
-Coming soon to Google Play · [marmogames.com](https://marmogames.com) · [github.com/marmogames](https://github.com/marmogames)
+[Get it on Google Play](https://play.google.com/store/apps/details?id=com.marmogames.slideasone) · [marmogames.com](https://marmogames.com) · [github.com/marmogames](https://github.com/marmogames)
 
 ## 🛠️ Tech
 
